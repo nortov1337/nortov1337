@@ -54,44 +54,32 @@ I work across frontend, backend, and desktop applications, turning ideas into fu
 
 <img src="https://skillicons.dev/icons?i=unity,lua&theme=dark" alt="Unity and Lua" />
 
-<img src="https://img.shields.io/badge/GLua-FF6A00?style=for-the-badge&logo=lua&logoColor=white&labelColor=0A0A0A" alt="GLua" />
-<img src="https://img.shields.io/badge/Hammer%2B%2B-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="Hammer++" />
+<img src="assets/icons/glua.svg" width="48" height="48" alt="GLua" title="GLua" />
+<img src="assets/icons/hammer.svg" width="48" height="48" alt="Hammer++" title="Hammer++" />
 
 ### DATABASES & TOOLS
 
 <img src="https://skillicons.dev/icons?i=postgres,prisma,git,github,vscode,docker,python&theme=dark" alt="Databases and development tools" />
 
 <br/>
-<img src="https://img.shields.io/badge/SQL-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="SQL" />
-<img src="https://img.shields.io/badge/NoSQL-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="NoSQL" />
-<img src="https://img.shields.io/badge/JSON-FF6A00?style=for-the-badge&logo=json&logoColor=white&labelColor=0A0A0A" alt="JSON" />
+<img src="assets/icons/sql.svg" width="48" height="48" alt="SQL" title="SQL" />
+<img src="assets/icons/nosql.svg" width="48" height="48" alt="NoSQL" title="NoSQL" />
+<img src="assets/icons/json.svg" width="48" height="48" alt="JSON" title="JSON" />
 
 ### LOCAL AI & HARDWARE
 
 <img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino" />
 <br/>
-<img src="https://img.shields.io/badge/Arduino_IDE-FF6A00?style=for-the-badge&logo=arduino&logoColor=white&labelColor=0A0A0A" alt="Arduino IDE" />
-<img src="https://img.shields.io/badge/ComfyUI-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="ComfyUI" />
-<img src="https://img.shields.io/badge/llama.cpp-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="llama.cpp" />
-<img src="https://img.shields.io/badge/Ollama-FF6A00?style=for-the-badge&logo=ollama&logoColor=white&labelColor=0A0A0A" alt="Ollama" />
+<img src="assets/icons/arduino-ide.svg" width="48" height="48" alt="Arduino IDE" title="Arduino IDE" />
+<img src="assets/icons/comfyui.svg" width="48" height="48" alt="ComfyUI" title="ComfyUI" />
+<img src="assets/icons/llama-cpp.svg" width="48" height="48" alt="llama.cpp" title="llama.cpp" />
+<img src="assets/icons/ollama.svg" width="48" height="48" alt="Ollama" title="Ollama" />
 
 </div>
 
 ---
 
 <div align="center">
-
-### `SYSTEM MESSAGE: KEEP BUILDING.`
-
-<img src="https://img.shields.io/badge/POWERED_BY-COFFEE_AND_CODE-FF6A00?style=flat-square&labelColor=0A0A0A" alt="Powered by coffee and code" />
-
-<br/><br/>
-
-<a href="https://github.com/nortov1337?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-FF6A00?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="Explore repositories" />
-</a>
-
-<br/><br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,55:301000,100:0A0A0A&height=100&section=footer" />
 
