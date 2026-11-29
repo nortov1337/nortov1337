@@ -1,77 +1,50 @@
-
-<!--
-  NORTOV | CYBERPUNK DEVELOPER PROFILE
-  Replace YOUR_USERNAME with your GitHub username.
--->
-
 <div align="center">
 
+# NORTOV
 
+**Building across web, games, desktop & hardware.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0A0A,45:301000,100:FF6A00&amp;height=200&amp;section=header&amp;text=NORTOV&amp;fontSize=72&amp;fontColor=FF8C00&amp;fontAlignY=38&amp;desc=FULL-STACK%20AND%20DESKTOP%20DEVELOPER&amp;descSize=17&amp;descColor=FFFFFF&amp;descAlignY=60&amp;animation=fadeIn" />
+TypeScript · C# · Lua · Python
 
-
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF6A00&center=true&vCenter=true&width=700&lines=FULL-STACK+%26+DESKTOP+DEVELOPER;REACT+%2F+NEXT.JS+%2F+NODE.JS;C%23+%2F+.NET+%2F+DESKTOP+APPS;BUILDING+SOFTWARE+BEYOND+THE+BROWSER" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="Status online" />
-<img src="https://img.shields.io/badge/WEB%20%26%20DESKTOP-DEVELOPER-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="Web and desktop developer" />
+[Website](https://nortov.win/) &nbsp; / &nbsp; [Projects](https://github.com/nortov1337?tab=repositories) &nbsp; / &nbsp; [YouTube](https://www.youtube.com/@nortov1337)
 
 </div>
 
 ---
 
-## `> WHOAMI`
+### Hey, I'm Nikolay 👋
 
-Full-stack and desktop developer building software for the web and desktop.
+I'm a developer from Ukraine who enjoys turning ideas into working software — from web apps and APIs to game projects, local AI experiments and electronics.
 
-I work across frontend, backend, and desktop applications, turning ideas into functional software.
+### What I work with
 
-- **Web:** React, Next.js, Node.js
-- **Desktop:** C#, .NET
-- **Database:** PostgreSQL
-- **Interests:** Software engineering, application development, open source
+**Web & backend**  
+TypeScript · JavaScript · React · Next.js · Node.js · Express · Vite  
+HTML · CSS · Tailwind CSS · JSON
 
-> `Build. Break. Learn. Repeat.`
+**Desktop & game development**  
+C# · .NET · Unity · Lua · GLua · Hammer++
 
-## `> TECH_STACK`
+**Data**  
+SQL · NoSQL
 
-<div align="center">
+**Local AI & creative tools**  
+Python · ComfyUI · llama.cpp · Ollama
 
-### WEB DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind&theme=dark" alt="Web development technologies" />
-
-### DESKTOP DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio&theme=dark" alt="C Sharp, .NET and Visual Studio" />
-
-### DATABASES & TOOLS
-
-<img src="https://skillicons.dev/icons?i=postgres,prisma,git,github,vscode,docker,python&theme=dark" alt="Databases and development tools" />
-
-</div>
+**Hardware**  
+Arduino · Arduino IDE
 
 ---
 
+### Selected projects
+
+- **[XtraControl](https://github.com/nortov1337/XtraControl)** — a control panel for managing VPS/VDS servers.
+- **[FileSharing](https://github.com/nortov1337/FileSharing)** — a file sharing service with custom links and user accounts.
+- **[Repabin](https://github.com/nortov1337/Repabin)** — a pastebin with syntax highlighting and custom links.
+- **[urlshortener](https://github.com/nortov1337/urlshortener)** — a URL shortener built with Next.js.
+
 <div align="center">
 
-### `SYSTEM MESSAGE: KEEP BUILDING.`
-
-<img src="https://img.shields.io/badge/POWERED_BY-COFFEE_AND_CODE-FF6A00?style=flat-square&labelColor=0A0A0A" alt="Powered by coffee and code" />
-
-<br/><br/>
-
-<a href="https://github.com/nortov1337?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-FF6A00?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A" alt="Explore repositories" />
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,55:301000,100:0A0A0A&height=100&section=footer" />
+<sub>Ideas → experiments → things that work.</sub>
 
 </div>
