@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0A0A,45:301000,100:FF6A00&amp;height=200&amp;section=header&amp;text=NORTOV&amp;fontSize=72&amp;fontColor=FF8C00&amp;fontAlignY=38&amp;desc=FULL-STACK%20DEVELOPER%20%26amp%3B%20TECHNICAL%20GENERALIST&amp;descSize=17&amp;descColor=FFFFFF&amp;descAlignY=60&amp;animation=fadeIn" alt="NORTOV — Full-Stack Developer &amp; technical Generalist" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0A0A,45:301000,100:FF6A00&amp;height=200&amp;section=header&amp;text=NORTOV&amp;fontSize=72&amp;fontColor=FF8C00&amp;fontAlignY=38&amp;desc=FULL-STACK%20DEVELOPER%20%26amp%3B%20TECHNICAL%20GENERALIST&amp;descSize=17&amp;descColor=FFFFFF&amp;descAlignY=60&amp;animation=fadeIn" alt="NORTOV — Full-Stack Developer &amp; Technical Generalist" />
 
 <a href="https://github.com/nortov1337?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-FF6A00?style=for-the-badge&amp;labelColor=0A0A0A&amp;logo=github" alt="GitHub repositories" /></a>
 <a href="#tech-stack"><img src="https://img.shields.io/badge/Profile-Tech%20Stack-FF6A00?style=for-the-badge&amp;labelColor=0A0A0A" alt="Tech stack" /></a>
@@ -11,7 +11,7 @@
 
 ## `> WHOAMI`
 
-Full-Stack Developer & technical Generalist.
+Full-Stack Developer & Technical Generalist.
 
 I build web applications and write firmware for Arduino boards and other microcontrollers. I also work on system applications from time to time.
 
