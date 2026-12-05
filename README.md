@@ -1,25 +1,9 @@
-
-<!--
-  NORTOV | CYBERPUNK DEVELOPER PROFILE
-  Replace YOUR_USERNAME with your GitHub username.
--->
-
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0A0A,45:301000,100:FF6A00&amp;height=200&amp;section=header&amp;text=NORTOV&amp;fontSize=72&amp;fontColor=FF8C00&amp;fontAlignY=38&amp;desc=Full-Stack%20Developer%20%26%20technical%20Generalist&amp;descSize=17&amp;descColor=FFFFFF&amp;descAlignY=60&amp;animation=fadeIn" alt="NORTOV — Full-Stack Developer &amp; technical Generalist" />
 
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A0A0A,45:301000,100:FF6A00&amp;height=200&amp;section=header&amp;text=NORTOV&amp;fontSize=72&amp;fontColor=FF8C00&amp;fontAlignY=38&amp;desc=FULL-STACK%20AND%20DESKTOP%20DEVELOPER&amp;descSize=17&amp;descColor=FFFFFF&amp;descAlignY=60&amp;animation=fadeIn" />
-
-
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF6A00&center=true&vCenter=true&width=700&lines=FULL-STACK+%26+DESKTOP+DEVELOPER;REACT+%2F+NEXT.JS+%2F+NODE.JS;C%23+%2F+.NET+%2F+DESKTOP+APPS;BUILDING+SOFTWARE+BEYOND+THE+BROWSER" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="Status online" />
-<img src="https://img.shields.io/badge/WEB%20%26%20DESKTOP-DEVELOPER-FF6A00?style=for-the-badge&labelColor=0A0A0A" alt="Web and desktop developer" />
+<a href="https://github.com/nortov1337?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-FF6A00?style=for-the-badge&amp;labelColor=0A0A0A&amp;logo=github" alt="GitHub repositories" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/Profile-Tech%20Stack-FF6A00?style=for-the-badge&amp;labelColor=0A0A0A" alt="Tech stack" /></a>
 
 </div>
 
@@ -27,7 +11,7 @@
 
 ## `> WHOAMI`
 
-Full-stack and desktop developer building software for the web and desktop.
+Full-Stack Developer & technical Generalist.
 
 I work across frontend, backend, and desktop applications, turning ideas into functional software.
 
@@ -38,6 +22,7 @@ I work across frontend, backend, and desktop applications, turning ideas into fu
 
 > `Build. Break. Learn. Repeat.`
 
+<a name="tech-stack"></a>
 ## `> TECH_STACK`
 
 <div align="center">
