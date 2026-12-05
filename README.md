@@ -13,14 +13,7 @@
 
 Full-Stack Developer & technical Generalist.
 
-I work across frontend, backend, and desktop applications, turning ideas into functional software.
-
-- **Web:** React, Next.js, Node.js
-- **Desktop:** C#, .NET
-- **Database:** PostgreSQL
-- **Interests:** Software engineering, application development, open source
-
-> `Build. Break. Learn. Repeat.`
+I build web applications and write firmware for Arduino boards and other microcontrollers. I also work on system applications from time to time.
 
 <a name="tech-stack"></a>
 ## `> TECH_STACK`
